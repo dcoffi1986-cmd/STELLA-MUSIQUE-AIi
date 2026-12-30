@@ -15,4 +15,4 @@ self.addEventListener('fetch', event => {
     if (response.ok) { const copy = response.clone(); event.waitUntil(caches.open(CACHE).then(cache => cache.put(PAGE, copy)).catch(() => {})); }
     return response;
   }).catch(async () => (await caches.match(PAGE)) || Response.error()));
-});
+});// Publication V1.1
